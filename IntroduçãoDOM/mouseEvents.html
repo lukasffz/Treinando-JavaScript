@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Introdução [DOM]</title>
+</head>
+<body>
+    <header>
+        <h1>Introdução [DOM]</h1>
+    </header>
+    <main>
+        <h3>Document Object Model [DOM]</h3>
+        <p>Aprendendo a usar <strong>DOM</strong> em JavaScript</p>
+        <div id="area">
+            Interaja...
+        </div>
+        <!-- <script src="./scripts/script.js"></script> -->
+        <script>
+            var area = document.getElementById('area');
+            area.addEventListener('click', clicar);
+            area.addEventListener('mouseenter', entrar);
+            area.addEventListener('mouseout', sair);
+            // Variável area poderia ter sido criada também dentro de cada função, e não de maneira global.
+            
+            function clicar(){
+                area.style.background = 'blue';
+                area.innerText = "Clicou";
+            };
+            function entrar(){
+                area.innerText = 'Entrou!';
+            }
+            function sair(){
+                area.style.background = '#2d135c';
+                area.innerText = 'Saiu!';
+            }
+        </script>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
